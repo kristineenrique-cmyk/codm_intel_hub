@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODM Intel Hub - Call of Duty: Mobile</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a; /* Dark background */
+            color: #f0f0f0; /* Light text */
+            line-height: 1.6;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #333333;
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 3px solid #ff4500; /* Orange accent */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #ffffff;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #f0f0f0;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff4500; /* Orange hover effect */
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Styling */
+        section {
+            background-color: #242424; /* Slightly lighter dark section background */
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        section h2 {
+            color: #ff4500;
+            border-bottom: 2px solid #555555;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 1.8em;
+        }
+
+        /* Card Layout for Game Modes */
+        .modes-grid, .weapons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #333333;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 5px solid #ff4500;
+        }
+
+        .card h3 {
+            color: #ffffff;
+            margin-top: 0;
+        }
+
+        .card p {
+            font-size: 0.95em;
+            color: #cccccc;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333333;
+            color: #888888;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CODM INTEL HUB</h1>
+        <nav>
+            <ul>
+                <li><a href="#news">Latest Intel</a></li>
+                <li><a href="#modes">Game Modes</a></li>
+                <li><a href="#weapons">Weapons</a></li>
+                <li><a href="https://www.callofduty.com/mobile" target="_blank">Official Site</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <section id="news">
+            <h2>🔥 Latest Intel (Season 11 Update)</h2>
+            <p>
+                The new season brings the map "Dome" to the Multiplayer rotation and introduces the highly anticipated FFAR 1 Assault Rifle. Battle Royale players will notice significant adjustments to vehicle physics and a new utility item.
+            </p>
+            <ul>
+                <li>New Map: Dome (MP)</li>
+                <li>New Weapon: FFAR 1 (AR)</li>
+                <li>Battle Pass: Featuring Epic Operator 'Dark Shepherd - Arctic Shadow'</li>
+                <li>Ranked Series Reset: Climb the ranks for new exclusive rewards!</li>
+            </ul>
+        </section>
+
+        <section id="modes">
+            <h2>⚔️ Core Game Modes</h2>
+            <div class="modes-grid">
+                
+                <div class="card">
+                    <h3>Multiplayer (MP)</h3>
+                    <p>Fast-paced, objective-based action across iconic maps like Shipment, Nuketown, and Crash. Includes TDM, Domination, Hardpoint, and more.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Battle Royale (BR)</h3>
+                    <p>100 players parachute onto a massive map (Isolated or Alcatraz), scavenge for loot, and fight to be the last squad standing.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Zombies</h3>
+                    <p>Co-op mode where players fight endless waves of the undead. Survive rounds and complete objectives for powerful rewards.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>Ground War</h3>
+                    <p>Large-scale 10v10 battles with vehicles on expanded maps, combining elements of MP and BR.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="weapons">
+            <h2>🔫 Weapon Class Overview</h2>
+            <div class="weapons-grid">
+                
+                <div class="card">
+                    <h3>Assault Rifles (AR)</h3>
+                    <p>Versatile, medium-range weapons. Great all-rounders like the Kilo 141 and M4.</p>
+                </div>
+
+                <div class="card">
+                    <h3>SMGs</h3>
+                    <p>High fire rate, excellent for close-quarters combat. Favourites include the Fennec and RUS-79U.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Snipers & Marksman</h3>
+                    <p>Long-range precision and one-shot elimination potential. DL Q33 and SKS are key choices.</p>
+                </div>
+
+                <div class="card">
+                    <h3>LMGs</h3>
+                    <p>High capacity and sustained fire support, best for holding objectives or suppression.</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>This is an unofficial fan information hub. Call of Duty: Mobile is a property of Activision Publishing, Inc. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
